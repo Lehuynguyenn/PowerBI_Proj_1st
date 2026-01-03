@@ -1,5 +1,4 @@
 # Global Sales Performance & Market Analysis
-***
 #### 📌 Project Overview
 This project involves the development of a comprehensive Business Intelligence solution to analyze global sales trends for a retail company spanning three major product categories: **Bikes, Accessories, and Clothing**. The goal was to transform raw multi-country data into actionable insights regarding product lifecycles and regional market penetration.
 
